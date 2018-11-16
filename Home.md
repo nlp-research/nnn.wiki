@@ -1,7 +1,7 @@
 decode_length 관련
 - 디코딩 되는 사이즈는 `<EOS>`가 나오는 순간까지로 설정하거나 강제로 길이를 제한할 수 있다.
 - 기본 디코딩 사이즈는 `인코딩 사이즈 + 50`
-- <EOS>가 나오는 순간까지만 디코딩을 하려면 problem.py (problem을 정의한 파일)에서 다음과 같이 정의해야 한다.
+- `<EOS>`가 나오는 순간까지만 디코딩을 하려면 problem.py (problem을 정의한 파일)에서 다음과 같이 정의해야 한다.
 ```python
 def hparams(self, defaults, unused_model_hparams):
  p.stop_at_eos = int(True) # False일 경우 EOS에서 멈추지 않는다.
